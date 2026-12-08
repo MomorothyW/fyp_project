@@ -1,0 +1,33 @@
+# Embody / Envoy (auto-managed)
+Backup/
+logs/
+CrashAutoSave*
+.venv/
+.mcp.json
+.embody_backup/
+.tdn_backup/
+opencode.json
+.cursor/mcp.json
+.vscode/mcp.json
+.gemini/settings.json
+.codex/config.toml
+.agents/mcp_config.json
+**/.embody/*
+!**/.embody/project.json
+.claude/settings.local.json
+.claude/projects/
+briefs/
+__pycache__/
+.DS_Store
+
+# Project: only the link file interactive.toe is the shared, always-latest project
+interactive.[0-9]*.toe
+TDImportCache/
+Claude outputs/
+
+# Not shipped to classmates: AI tooling (stays local on the dev machine)
+.embody/project.json
+.claude/
+CLAUDE.md
+AGENTS.md
+TDPyEnvManagerContext.yaml

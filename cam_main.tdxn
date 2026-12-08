@@ -1,0 +1,26 @@
+format: tdxn
+version: '2.2'
+build: 1
+generator: Embody/6.3.6
+td_build: 099.2025.33230
+network_path: /cam_main
+options:
+  include_dat_content: false
+  include_storage: true
+type: cameraCOMP
+parameters:
+  ty: 0.25
+  tz: 2
+color: [0.3, 0.5, 0.9]
+tags:
+- tdxn
+operators:
+- name: file1
+  type: fileinPOP
+  parameters:
+    file: =app.samplesFolder + '/Geo/defcam.tog'
+  flags:
+  - display
+  - viewer
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

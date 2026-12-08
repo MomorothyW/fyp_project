@@ -1,0 +1,58 @@
+format: tdxn
+version: '2.2'
+build: 1
+generator: Embody/6.3.6
+td_build: 099.2025.33230
+network_path: /geo_points
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  material: ./pointsprite_points
+color: [0.3, 0.5, 0.9]
+tags:
+- tdxn
+operators:
+- name: null_out
+  type: nullPOP
+  flags:
+  - display
+  - render
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - convert_points
+- name: select_points
+  type: selectPOP
+  parameters:
+    pop: ../blend1
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: convert_points
+  type: convertPOP
+  parameters:
+    convert: topointprims
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - select_points
+- name: pointsprite_points
+  type: pointspriteMAT
+  parameters:
+    pointsize: 3
+    skelrootpath: =parent()
+  position: [800, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+annotations:
+- name: annotate1
+  mode: annotate
+  title: Point Geometry
+  text: Select blend1, add point primitives, shade with point sprites
+  position: [-70, -470]
+  size: [1070, 730]
+  color: [0.2, 0.35, 0.5]
+  opacity: 0.4
